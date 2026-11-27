@@ -30,3 +30,7 @@ Deployed on Posit Connect Cloud from this repository. `manifest.json` lists the 
 ```r
 rsconnect::writeManifest(appFiles = "app.R", appPrimaryDoc = "app.R")
 ```
+
+## Maintainer
+
+Shuxin Tang ([hydralynette@gmail.com](mailto:hydralynette@gmail.com))
