@@ -2,7 +2,9 @@
 
 An interactive R Shiny dashboard for comparing group sequential interim monitoring designs, built on the [interimlook](https://github.com/shuxint/interimlook) R package.
 
-![interimlook dashboard: design comparison table and cumulative alpha spending plot](screenshots/design-explorer.png)
+**Live demo:** [01a21a81-fdf4-30de-7b81-b01cc2a6b4c0.share.connect.posit.cloud](https://01a21a81-fdf4-30de-7b81-b01cc2a6b4c0.share.connect.posit.cloud/)
+
+[![interimlook dashboard: design comparison table and cumulative alpha spending plot](screenshots/design-explorer.png)](https://01a21a81-fdf4-30de-7b81-b01cc2a6b4c0.share.connect.posit.cloud/)
 
 ## Features
 
